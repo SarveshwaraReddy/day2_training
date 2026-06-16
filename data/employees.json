@@ -1,0 +1,18 @@
+[
+    {
+        "employee_id": "101",
+        "name": "bob",
+        "email": "bob121@abc.in",
+        "department": "IT",
+        "salary": 30000.0,
+        "experience": 1
+    },
+    {
+        "employee_id": "102",
+        "name": "brad",
+        "email": "brad007@abc.in",
+        "department": "IT",
+        "salary": 55000.0,
+        "experience": 2
+    }
+]
